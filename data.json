@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:07:08.225Z",
+  "generatedAt": "2026-11-28T19:18:49.371Z",
   "season": "2026",
   "currentWeek": 12,
   "league": {
@@ -26,7 +26,7 @@
       "efficiency": 87.69,
       "benchPoints": 209.48,
       "playoffOdds": 100,
-      "topSeedOdds": 73.99,
+      "topSeedOdds": 74.29,
       "avgPoints": 135.7,
       "weekly": [
         {
@@ -112,7 +112,7 @@
       "efficiency": 91.94,
       "benchPoints": 130.54,
       "playoffOdds": 100,
-      "topSeedOdds": 22.47,
+      "topSeedOdds": 22.04,
       "avgPoints": 135.42,
       "weekly": [
         {
@@ -198,7 +198,7 @@
       "efficiency": 86.02,
       "benchPoints": 218.12,
       "playoffOdds": 100,
-      "topSeedOdds": 3.51,
+      "topSeedOdds": 3.64,
       "avgPoints": 122,
       "weekly": [
         {
@@ -283,8 +283,8 @@
       "allPlayLosses": 65,
       "efficiency": 93.48,
       "benchPoints": 86.1,
-      "playoffOdds": 98.5,
-      "topSeedOdds": 0.02,
+      "playoffOdds": 98.59,
+      "topSeedOdds": 0.03,
       "avgPoints": 112.23,
       "weekly": [
         {
@@ -369,7 +369,7 @@
       "allPlayLosses": 49,
       "efficiency": 94.07,
       "benchPoints": 83.1,
-      "playoffOdds": 89.2,
+      "playoffOdds": 89.12,
       "topSeedOdds": 0,
       "avgPoints": 119.79,
       "weekly": [
@@ -455,8 +455,8 @@
       "allPlayLosses": 58,
       "efficiency": 92.82,
       "benchPoints": 101,
-      "playoffOdds": 87.27,
-      "topSeedOdds": 0.01,
+      "playoffOdds": 86.65,
+      "topSeedOdds": 0,
       "avgPoints": 118.77,
       "weekly": [
         {
@@ -541,7 +541,7 @@
       "allPlayLosses": 57,
       "efficiency": 90.6,
       "benchPoints": 138.56,
-      "playoffOdds": 19.21,
+      "playoffOdds": 19.34,
       "topSeedOdds": 0,
       "avgPoints": 121.44,
       "weekly": [
@@ -713,7 +713,7 @@
       "allPlayLosses": 71,
       "efficiency": 86.02,
       "benchPoints": 196.68,
-      "playoffOdds": 2.44,
+      "playoffOdds": 2.46,
       "topSeedOdds": 0,
       "avgPoints": 110.02,
       "weekly": [
@@ -799,7 +799,7 @@
       "allPlayLosses": 81,
       "efficiency": 91.44,
       "benchPoints": 105.96,
-      "playoffOdds": 0.56,
+      "playoffOdds": 0.69,
       "topSeedOdds": 0,
       "avgPoints": 102.93,
       "weekly": [
@@ -885,7 +885,7 @@
       "allPlayLosses": 84,
       "efficiency": 88.29,
       "benchPoints": 149.24,
-      "playoffOdds": 0.87,
+      "playoffOdds": 1.2,
       "topSeedOdds": 0,
       "avgPoints": 102.27,
       "weekly": [
