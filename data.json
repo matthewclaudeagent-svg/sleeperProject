@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:10:34.360Z",
+  "generatedAt": "2026-11-29T17:18:13.641Z",
   "season": "2026",
   "currentWeek": 12,
   "league": {
@@ -26,7 +26,7 @@
       "efficiency": 87.69,
       "benchPoints": 209.48,
       "playoffOdds": 100,
-      "topSeedOdds": 73.91,
+      "topSeedOdds": 73.89,
       "avgPoints": 135.7,
       "weekly": [
         {
@@ -112,7 +112,7 @@
       "efficiency": 91.94,
       "benchPoints": 130.54,
       "playoffOdds": 100,
-      "topSeedOdds": 22.7,
+      "topSeedOdds": 22.68,
       "avgPoints": 135.42,
       "weekly": [
         {
@@ -198,7 +198,7 @@
       "efficiency": 86.02,
       "benchPoints": 218.12,
       "playoffOdds": 100,
-      "topSeedOdds": 3.38,
+      "topSeedOdds": 3.41,
       "avgPoints": 122,
       "weekly": [
         {
@@ -283,8 +283,8 @@
       "allPlayLosses": 65,
       "efficiency": 93.48,
       "benchPoints": 86.1,
-      "playoffOdds": 98.79,
-      "topSeedOdds": 0.01,
+      "playoffOdds": 98.72,
+      "topSeedOdds": 0.02,
       "avgPoints": 112.23,
       "weekly": [
         {
@@ -369,7 +369,7 @@
       "allPlayLosses": 49,
       "efficiency": 94.07,
       "benchPoints": 83.1,
-      "playoffOdds": 88.63,
+      "playoffOdds": 88.95,
       "topSeedOdds": 0,
       "avgPoints": 119.79,
       "weekly": [
@@ -455,7 +455,7 @@
       "allPlayLosses": 58,
       "efficiency": 92.82,
       "benchPoints": 101,
-      "playoffOdds": 86.33,
+      "playoffOdds": 86.8,
       "topSeedOdds": 0,
       "avgPoints": 118.77,
       "weekly": [
@@ -541,7 +541,7 @@
       "allPlayLosses": 57,
       "efficiency": 90.6,
       "benchPoints": 138.56,
-      "playoffOdds": 19.92,
+      "playoffOdds": 19.5,
       "topSeedOdds": 0,
       "avgPoints": 121.44,
       "weekly": [
@@ -627,7 +627,7 @@
       "allPlayLosses": 64,
       "efficiency": 89.89,
       "benchPoints": 137.12,
-      "playoffOdds": 2.2,
+      "playoffOdds": 1.94,
       "topSeedOdds": 0,
       "avgPoints": 110.86,
       "weekly": [
@@ -799,7 +799,7 @@
       "allPlayLosses": 81,
       "efficiency": 91.44,
       "benchPoints": 105.96,
-      "playoffOdds": 0.71,
+      "playoffOdds": 0.66,
       "topSeedOdds": 0,
       "avgPoints": 102.93,
       "weekly": [
@@ -885,7 +885,7 @@
       "allPlayLosses": 84,
       "efficiency": 88.29,
       "benchPoints": 149.24,
-      "playoffOdds": 0.95,
+      "playoffOdds": 0.96,
       "topSeedOdds": 0,
       "avgPoints": 102.27,
       "weekly": [
@@ -2375,11 +2375,11 @@
         },
         {
           "slot": "TE",
-          "id": "11604",
-          "name": "Brock Bowers",
+          "id": "5844",
+          "name": "T.J. Hockenson",
           "pos": "TE",
-          "nflTeam": "LV",
-          "points": 149.8,
+          "nflTeam": "MIN",
+          "points": 55.8,
           "livePoints": 0
         },
         {
@@ -2420,6 +2420,14 @@
           "livePoints": 0
         },
         {
+          "id": "11604",
+          "name": "Brock Bowers",
+          "pos": "TE",
+          "nflTeam": "LV",
+          "points": 149.8,
+          "livePoints": 0
+        },
+        {
           "id": "9500",
           "name": "Josh Downs",
           "pos": "WR",
@@ -2433,14 +2441,6 @@
           "pos": "WR",
           "nflTeam": "JAX",
           "points": 59.9,
-          "livePoints": 0
-        },
-        {
-          "id": "5844",
-          "name": "T.J. Hockenson",
-          "pos": "TE",
-          "nflTeam": "MIN",
-          "points": 55.8,
           "livePoints": 0
         },
         {
@@ -3106,11 +3106,11 @@
         },
         {
           "slot": "FLEX",
-          "id": "13296",
-          "name": "Caleb Douglas",
+          "id": "4177",
+          "name": "Mack Hollins",
           "pos": "WR",
-          "nflTeam": "MIA",
-          "points": 5,
+          "nflTeam": "NE",
+          "points": 0,
           "livePoints": 0
         },
         {
@@ -3166,11 +3166,11 @@
           "livePoints": 0
         },
         {
-          "id": "12483",
-          "name": "Jack Bech",
+          "id": "13296",
+          "name": "Caleb Douglas",
           "pos": "WR",
-          "nflTeam": "LV",
-          "points": 0,
+          "nflTeam": "MIA",
+          "points": 5,
           "livePoints": 0
         },
         {
@@ -3452,8 +3452,8 @@
           "livePoints": 0
         },
         {
-          "id": "745",
-          "name": "Marshawn Lynch",
+          "id": "2315",
+          "name": "Todd Gurley",
           "pos": "RB",
           "nflTeam": null,
           "points": 0,
