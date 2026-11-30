@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:29:45.098Z",
+  "generatedAt": "2026-11-30T05:07:50.833Z",
   "season": "2026",
   "currentWeek": 12,
   "league": {
@@ -26,7 +26,7 @@
       "efficiency": 87.69,
       "benchPoints": 209.48,
       "playoffOdds": 100,
-      "topSeedOdds": 73.18,
+      "topSeedOdds": 74.08,
       "avgPoints": 135.7,
       "weekly": [
         {
@@ -112,7 +112,7 @@
       "efficiency": 91.94,
       "benchPoints": 130.54,
       "playoffOdds": 100,
-      "topSeedOdds": 23.19,
+      "topSeedOdds": 22.6,
       "avgPoints": 135.42,
       "weekly": [
         {
@@ -198,7 +198,7 @@
       "efficiency": 86.02,
       "benchPoints": 218.12,
       "playoffOdds": 100,
-      "topSeedOdds": 3.63,
+      "topSeedOdds": 3.28,
       "avgPoints": 122,
       "weekly": [
         {
@@ -283,8 +283,8 @@
       "allPlayLosses": 65,
       "efficiency": 93.48,
       "benchPoints": 86.1,
-      "playoffOdds": 98.74,
-      "topSeedOdds": 0,
+      "playoffOdds": 98.47,
+      "topSeedOdds": 0.04,
       "avgPoints": 112.23,
       "weekly": [
         {
@@ -369,7 +369,7 @@
       "allPlayLosses": 49,
       "efficiency": 94.07,
       "benchPoints": 83.1,
-      "playoffOdds": 88.68,
+      "playoffOdds": 88.45,
       "topSeedOdds": 0,
       "avgPoints": 119.79,
       "weekly": [
@@ -455,7 +455,7 @@
       "allPlayLosses": 58,
       "efficiency": 92.82,
       "benchPoints": 101,
-      "playoffOdds": 86.76,
+      "playoffOdds": 86.86,
       "topSeedOdds": 0,
       "avgPoints": 118.77,
       "weekly": [
@@ -541,7 +541,7 @@
       "allPlayLosses": 57,
       "efficiency": 90.6,
       "benchPoints": 138.56,
-      "playoffOdds": 19.93,
+      "playoffOdds": 19.92,
       "topSeedOdds": 0,
       "avgPoints": 121.44,
       "weekly": [
@@ -627,7 +627,7 @@
       "allPlayLosses": 64,
       "efficiency": 89.89,
       "benchPoints": 137.12,
-      "playoffOdds": 2,
+      "playoffOdds": 2.07,
       "topSeedOdds": 0,
       "avgPoints": 110.86,
       "weekly": [
@@ -713,7 +713,7 @@
       "allPlayLosses": 71,
       "efficiency": 86.02,
       "benchPoints": 196.68,
-      "playoffOdds": 2.2,
+      "playoffOdds": 2.63,
       "topSeedOdds": 0,
       "avgPoints": 110.02,
       "weekly": [
@@ -799,7 +799,7 @@
       "allPlayLosses": 81,
       "efficiency": 91.44,
       "benchPoints": 105.96,
-      "playoffOdds": 0.68,
+      "playoffOdds": 0.64,
       "topSeedOdds": 0,
       "avgPoints": 102.93,
       "weekly": [
@@ -885,7 +885,7 @@
       "allPlayLosses": 84,
       "efficiency": 88.29,
       "benchPoints": 149.24,
-      "playoffOdds": 1.01,
+      "playoffOdds": 0.96,
       "topSeedOdds": 0,
       "avgPoints": 102.27,
       "weekly": [
@@ -2210,6 +2210,14 @@
       "points": 69.3
     },
     {
+      "player": "Matt Gay",
+      "pos": "K",
+      "team": "Schmiddy1",
+      "rosterId": 9,
+      "week": 4,
+      "points": 69
+    },
+    {
       "player": "Jonah Coleman",
       "pos": "RB",
       "team": "Team t-hart",
@@ -2234,6 +2242,14 @@
       "points": 63.9
     },
     {
+      "player": "Stefon Diggs",
+      "pos": "WR",
+      "team": "Team t-hart",
+      "rosterId": 10,
+      "week": 6,
+      "points": 63.3
+    },
+    {
       "player": "Steelers",
       "pos": "DEF",
       "team": "Schmiddy1",
@@ -2248,22 +2264,6 @@
       "rosterId": 11,
       "week": 1,
       "points": 61.2
-    },
-    {
-      "player": "Stefon Diggs",
-      "pos": "WR",
-      "team": "Team t-hart",
-      "rosterId": 10,
-      "week": 6,
-      "points": 59.3
-    },
-    {
-      "player": "Matt Gay",
-      "pos": "K",
-      "team": "Schmiddy1",
-      "rosterId": 9,
-      "week": 4,
-      "points": 56
     },
     {
       "player": "Aaron Rodgers",
@@ -2290,12 +2290,20 @@
       "points": 49.5
     },
     {
+      "player": "KC Concepcion Jr.",
+      "pos": "WR",
+      "team": "casper05",
+      "rosterId": 5,
+      "week": 7,
+      "points": 48.5
+    },
+    {
       "player": "Kaelon Black",
       "pos": "RB",
       "team": "casper05",
       "rosterId": 5,
       "week": 1,
-      "points": 46.9
+      "points": 47.4
     },
     {
       "player": "Rams",
@@ -2312,14 +2320,6 @@
       "rosterId": 1,
       "week": 4,
       "points": 44.92
-    },
-    {
-      "player": "Emmett Johnson",
-      "pos": "RB",
-      "team": "Crashee and Co.",
-      "rosterId": 1,
-      "week": 10,
-      "points": 43.9
     }
   ],
   "rosters": [
@@ -2407,7 +2407,7 @@
           "pos": "DEF",
           "nflTeam": "WAS",
           "points": 29,
-          "livePoints": 12
+          "livePoints": 20
         }
       ],
       "bench": [
@@ -2528,7 +2528,7 @@
           "pos": "TE",
           "nflTeam": "WAS",
           "points": 10.6,
-          "livePoints": 2.8
+          "livePoints": 6.8
         },
         {
           "slot": "FLEX",
@@ -2640,7 +2640,7 @@
           "pos": "RB",
           "nflTeam": "CLE",
           "points": 108.2,
-          "livePoints": 0
+          "livePoints": 8.6
         },
         {
           "slot": "WR",
@@ -2667,7 +2667,7 @@
           "pos": "TE",
           "nflTeam": "CLE",
           "points": 118.4,
-          "livePoints": 0
+          "livePoints": 10.9
         },
         {
           "slot": "FLEX",
@@ -2704,7 +2704,7 @@
           "pos": "RB",
           "nflTeam": "NE",
           "points": 115.2,
-          "livePoints": 40.8
+          "livePoints": 42
         },
         {
           "id": "9484",
@@ -2736,7 +2736,7 @@
           "pos": "DEF",
           "nflTeam": "CLE",
           "points": 15,
-          "livePoints": 0
+          "livePoints": 7
         },
         {
           "id": "12499",
@@ -2833,7 +2833,7 @@
           "pos": "K",
           "nflTeam": "WAS",
           "points": 18,
-          "livePoints": 5
+          "livePoints": 12
         },
         {
           "slot": "DEF",
@@ -2919,7 +2919,7 @@
           "pos": "RB",
           "nflTeam": "LV",
           "points": 177.6,
-          "livePoints": 0
+          "livePoints": 13.8
         },
         {
           "slot": "RB",
@@ -2937,7 +2937,7 @@
           "pos": "WR",
           "nflTeam": "SF",
           "points": 111.9,
-          "livePoints": 0
+          "livePoints": 5.9
         },
         {
           "slot": "WR",
@@ -2964,7 +2964,7 @@
           "pos": "WR",
           "nflTeam": "LAC",
           "points": 72.3,
-          "livePoints": 2.6
+          "livePoints": 5.8
         },
         {
           "slot": "K",
@@ -2999,7 +2999,7 @@
           "pos": "WR",
           "nflTeam": "CLE",
           "points": 88.7,
-          "livePoints": 0
+          "livePoints": 11.3
         },
         {
           "id": "JAX",
@@ -3023,7 +3023,7 @@
           "pos": "RB",
           "nflTeam": "SF",
           "points": 46.8,
-          "livePoints": 0.1
+          "livePoints": 0.6
         },
         {
           "id": "3271",
@@ -3066,7 +3066,7 @@
           "pos": "RB",
           "nflTeam": "SEA",
           "points": 24.9,
-          "livePoints": 9.4
+          "livePoints": 10
         },
         {
           "slot": "RB",
@@ -3124,12 +3124,11 @@
         },
         {
           "slot": "DEF",
-          "id": "TB",
-          "name": "Buccaneers",
-          "pos": "DEF",
-          "nflTeam": "TB",
-          "points": 32,
-          "livePoints": 0
+          "id": null,
+          "name": "Empty",
+          "pos": null,
+          "nflTeam": null,
+          "points": 0
         }
       ],
       "bench": [
@@ -3166,6 +3165,14 @@
           "livePoints": 4
         },
         {
+          "id": "TB",
+          "name": "Buccaneers",
+          "pos": "DEF",
+          "nflTeam": "TB",
+          "points": 32,
+          "livePoints": 0
+        },
+        {
           "id": "13296",
           "name": "Caleb Douglas",
           "pos": "WR",
@@ -3179,7 +3186,7 @@
           "pos": "QB",
           "nflTeam": "CLE",
           "points": 0,
-          "livePoints": 0
+          "livePoints": 17.4
         }
       ],
       "ir": []
@@ -3241,7 +3248,7 @@
           "pos": "TE",
           "nflTeam": "SF",
           "points": 146.1,
-          "livePoints": 4.7
+          "livePoints": 13.5
         },
         {
           "slot": "FLEX",
@@ -3302,7 +3309,7 @@
           "pos": "WR",
           "nflTeam": "SF",
           "points": 94,
-          "livePoints": 4.7
+          "livePoints": 16.9
         },
         {
           "id": "8132",
@@ -3310,7 +3317,7 @@
           "pos": "RB",
           "nflTeam": "ARI",
           "points": 36.9,
-          "livePoints": 14.9
+          "livePoints": 16.6
         },
         {
           "id": "12469",
@@ -3318,7 +3325,7 @@
           "pos": "RB",
           "nflTeam": "CLE",
           "points": 0,
-          "livePoints": 0
+          "livePoints": 6.1
         }
       ],
       "ir": []
@@ -3335,7 +3342,7 @@
           "pos": "QB",
           "nflTeam": "LV",
           "points": 0,
-          "livePoints": 0
+          "livePoints": 11.96
         },
         {
           "slot": "RB",
@@ -3452,9 +3459,9 @@
           "livePoints": 6.8
         },
         {
-          "id": "2315",
-          "name": "Todd Gurley",
-          "pos": "RB",
+          "id": "4895",
+          "name": "Lamar Atkins",
+          "pos": "WR",
           "nflTeam": null,
           "points": 0,
           "livePoints": 0
@@ -3492,7 +3499,7 @@
           "pos": "RB",
           "nflTeam": "SF",
           "points": 227.2,
-          "livePoints": 7.6
+          "livePoints": 19.1
         },
         {
           "slot": "WR",
@@ -3537,7 +3544,7 @@
           "pos": "K",
           "nflTeam": "LV",
           "points": 56,
-          "livePoints": 0
+          "livePoints": 13
         },
         {
           "slot": "DEF",
@@ -3572,7 +3579,7 @@
           "pos": "WR",
           "nflTeam": "SF",
           "points": 45.8,
-          "livePoints": 1.9
+          "livePoints": 3.3
         },
         {
           "id": "10213",
@@ -3580,7 +3587,7 @@
           "pos": "WR",
           "nflTeam": "LV",
           "points": 44.4,
-          "livePoints": 0
+          "livePoints": 3.4
         },
         {
           "id": "CHI",
@@ -3641,7 +3648,7 @@
           "pos": "WR",
           "nflTeam": "SEA",
           "points": 263.16,
-          "livePoints": 22.9
+          "livePoints": 26.8
         },
         {
           "slot": "WR",
@@ -3668,7 +3675,7 @@
           "pos": "RB",
           "nflTeam": "WAS",
           "points": 60.6,
-          "livePoints": 8
+          "livePoints": 15.7
         },
         {
           "slot": "K",
@@ -3696,7 +3703,7 @@
           "pos": "WR",
           "nflTeam": "WAS",
           "points": 119.1,
-          "livePoints": 9.6
+          "livePoints": 13.6
         },
         {
           "id": "4035",
@@ -3753,7 +3760,7 @@
           "pos": "QB",
           "nflTeam": "WAS",
           "points": 155.02,
-          "livePoints": 4.7
+          "livePoints": 8.1
         },
         {
           "slot": "RB",
@@ -3798,7 +3805,7 @@
           "pos": "TE",
           "nflTeam": "ARI",
           "points": 186.3,
-          "livePoints": 5.4
+          "livePoints": 18.7
         },
         {
           "slot": "FLEX",
@@ -3875,7 +3882,7 @@
           "pos": "RB",
           "nflTeam": "LV",
           "points": 20.7,
-          "livePoints": 0
+          "livePoints": 1.9
         }
       ],
       "ir": [
@@ -3973,7 +3980,7 @@
           "pos": "DEF",
           "nflTeam": "SF",
           "points": 89,
-          "livePoints": 7
+          "livePoints": 14
         }
       ],
       "bench": [
@@ -3999,7 +4006,7 @@
           "pos": "RB",
           "nflTeam": "LAC",
           "points": 96,
-          "livePoints": 19.6
+          "livePoints": 19.9
         },
         {
           "id": "2020",
