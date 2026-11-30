@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:07:50.833Z",
+  "generatedAt": "2026-11-30T17:46:51.349Z",
   "season": "2026",
   "currentWeek": 12,
   "league": {
@@ -26,7 +26,7 @@
       "efficiency": 87.69,
       "benchPoints": 209.48,
       "playoffOdds": 100,
-      "topSeedOdds": 74.08,
+      "topSeedOdds": 74.47,
       "avgPoints": 135.7,
       "weekly": [
         {
@@ -112,7 +112,7 @@
       "efficiency": 91.94,
       "benchPoints": 130.54,
       "playoffOdds": 100,
-      "topSeedOdds": 22.6,
+      "topSeedOdds": 21.75,
       "avgPoints": 135.42,
       "weekly": [
         {
@@ -198,7 +198,7 @@
       "efficiency": 86.02,
       "benchPoints": 218.12,
       "playoffOdds": 100,
-      "topSeedOdds": 3.28,
+      "topSeedOdds": 3.76,
       "avgPoints": 122,
       "weekly": [
         {
@@ -283,8 +283,8 @@
       "allPlayLosses": 65,
       "efficiency": 93.48,
       "benchPoints": 86.1,
-      "playoffOdds": 98.47,
-      "topSeedOdds": 0.04,
+      "playoffOdds": 98.63,
+      "topSeedOdds": 0.02,
       "avgPoints": 112.23,
       "weekly": [
         {
@@ -369,7 +369,7 @@
       "allPlayLosses": 49,
       "efficiency": 94.07,
       "benchPoints": 83.1,
-      "playoffOdds": 88.45,
+      "playoffOdds": 88.47,
       "topSeedOdds": 0,
       "avgPoints": 119.79,
       "weekly": [
@@ -455,7 +455,7 @@
       "allPlayLosses": 58,
       "efficiency": 92.82,
       "benchPoints": 101,
-      "playoffOdds": 86.86,
+      "playoffOdds": 87.21,
       "topSeedOdds": 0,
       "avgPoints": 118.77,
       "weekly": [
@@ -541,7 +541,7 @@
       "allPlayLosses": 57,
       "efficiency": 90.6,
       "benchPoints": 138.56,
-      "playoffOdds": 19.92,
+      "playoffOdds": 19.72,
       "topSeedOdds": 0,
       "avgPoints": 121.44,
       "weekly": [
@@ -627,7 +627,7 @@
       "allPlayLosses": 64,
       "efficiency": 89.89,
       "benchPoints": 137.12,
-      "playoffOdds": 2.07,
+      "playoffOdds": 2.03,
       "topSeedOdds": 0,
       "avgPoints": 110.86,
       "weekly": [
@@ -713,7 +713,7 @@
       "allPlayLosses": 71,
       "efficiency": 86.02,
       "benchPoints": 196.68,
-      "playoffOdds": 2.63,
+      "playoffOdds": 2.27,
       "topSeedOdds": 0,
       "avgPoints": 110.02,
       "weekly": [
@@ -799,7 +799,7 @@
       "allPlayLosses": 81,
       "efficiency": 91.44,
       "benchPoints": 105.96,
-      "playoffOdds": 0.64,
+      "playoffOdds": 0.57,
       "topSeedOdds": 0,
       "avgPoints": 102.93,
       "weekly": [
@@ -885,7 +885,7 @@
       "allPlayLosses": 84,
       "efficiency": 88.29,
       "benchPoints": 149.24,
-      "playoffOdds": 0.96,
+      "playoffOdds": 1.1,
       "topSeedOdds": 0,
       "avgPoints": 102.27,
       "weekly": [
@@ -3115,12 +3115,11 @@
         },
         {
           "slot": "K",
-          "id": "6650",
-          "name": "Chase McLaughlin",
-          "pos": "K",
-          "nflTeam": "TB",
-          "points": 15,
-          "livePoints": 0
+          "id": null,
+          "name": "Empty",
+          "pos": null,
+          "nflTeam": null,
+          "points": 0
         },
         {
           "slot": "DEF",
@@ -3157,19 +3156,19 @@
           "livePoints": 6.4
         },
         {
-          "id": "9501",
-          "name": "DeMario Douglas",
-          "pos": "WR",
-          "nflTeam": "NE",
-          "points": 33.2,
-          "livePoints": 4
-        },
-        {
           "id": "TB",
           "name": "Buccaneers",
           "pos": "DEF",
           "nflTeam": "TB",
           "points": 32,
+          "livePoints": 0
+        },
+        {
+          "id": "6650",
+          "name": "Chase McLaughlin",
+          "pos": "K",
+          "nflTeam": "TB",
+          "points": 15,
           "livePoints": 0
         },
         {
@@ -3179,6 +3178,14 @@
           "nflTeam": "MIA",
           "points": 5,
           "livePoints": 7.9
+        },
+        {
+          "id": "13317",
+          "name": "Ted Hurst III",
+          "pos": "WR",
+          "nflTeam": "TB",
+          "points": 0,
+          "livePoints": 0
         },
         {
           "id": "4017",
@@ -3596,6 +3603,14 @@
           "nflTeam": "CHI",
           "points": 39,
           "livePoints": 2
+        },
+        {
+          "id": "2505",
+          "name": "Darren Waller",
+          "pos": "TE",
+          "nflTeam": "CAR",
+          "points": 16.7,
+          "livePoints": 0
         }
       ],
       "ir": [
