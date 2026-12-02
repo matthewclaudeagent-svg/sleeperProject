@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:07:47.757Z",
+  "generatedAt": "2026-12-02T06:19:13.537Z",
   "season": "2026",
   "currentWeek": 13,
   "league": {
@@ -26,7 +26,7 @@
       "efficiency": 91.65,
       "benchPoints": 148.74,
       "playoffOdds": 100,
-      "topSeedOdds": 44.95,
+      "topSeedOdds": 44.35,
       "avgPoints": 136.13,
       "weekly": [
         {
@@ -118,7 +118,7 @@
       "efficiency": 87.32,
       "benchPoints": 234.48,
       "playoffOdds": 100,
-      "topSeedOdds": 46.16,
+      "topSeedOdds": 46.95,
       "avgPoints": 134.52,
       "weekly": [
         {
@@ -210,7 +210,7 @@
       "efficiency": 84.96,
       "benchPoints": 258.22,
       "playoffOdds": 100,
-      "topSeedOdds": 8.84,
+      "topSeedOdds": 8.66,
       "avgPoints": 121.53,
       "weekly": [
         {
@@ -302,7 +302,7 @@
       "efficiency": 93.03,
       "benchPoints": 103.8,
       "playoffOdds": 100,
-      "topSeedOdds": 0.05,
+      "topSeedOdds": 0.04,
       "avgPoints": 115.5,
       "weekly": [
         {
@@ -393,7 +393,7 @@
       "allPlayLosses": 65,
       "efficiency": 93.06,
       "benchPoints": 105.8,
-      "playoffOdds": 94.66,
+      "playoffOdds": 95.07,
       "topSeedOdds": 0,
       "avgPoints": 118.19,
       "weekly": [
@@ -485,7 +485,7 @@
       "allPlayLosses": 57,
       "efficiency": 93.53,
       "benchPoints": 98.8,
-      "playoffOdds": 69.84,
+      "playoffOdds": 69.91,
       "topSeedOdds": 0,
       "avgPoints": 119.03,
       "weekly": [
@@ -577,7 +577,7 @@
       "allPlayLosses": 57,
       "efficiency": 91.44,
       "benchPoints": 140.96,
-      "playoffOdds": 31.81,
+      "playoffOdds": 31.16,
       "topSeedOdds": 0,
       "avgPoints": 125.51,
       "weekly": [
@@ -669,7 +669,7 @@
       "allPlayLosses": 66,
       "efficiency": 90.86,
       "benchPoints": 137.12,
-      "playoffOdds": 3.69,
+      "playoffOdds": 3.86,
       "topSeedOdds": 0,
       "avgPoints": 113.64,
       "weekly": [
@@ -2637,11 +2637,11 @@
         },
         {
           "slot": "FLEX",
-          "id": "13394",
-          "name": "Josh Cameron",
+          "id": "9487",
+          "name": "Parker Washington",
           "pos": "WR",
           "nflTeam": "JAX",
-          "points": 10.8,
+          "points": 156.1,
           "livePoints": 0
         },
         {
@@ -2664,14 +2664,6 @@
         }
       ],
       "bench": [
-        {
-          "id": "9487",
-          "name": "Parker Washington",
-          "pos": "WR",
-          "nflTeam": "JAX",
-          "points": 156.1,
-          "livePoints": 0
-        },
         {
           "id": "7526",
           "name": "Jaylen Waddle",
@@ -2702,6 +2694,14 @@
           "pos": "RB",
           "nflTeam": "TB",
           "points": 69.9,
+          "livePoints": 0
+        },
+        {
+          "id": "13394",
+          "name": "Josh Cameron",
+          "pos": "WR",
+          "nflTeam": "JAX",
+          "points": 10.8,
           "livePoints": 0
         },
         {
@@ -2740,11 +2740,11 @@
         },
         {
           "slot": "RB",
-          "id": "12512",
-          "name": "Quinshon Judkins",
+          "id": "7611",
+          "name": "Rhamondre Stevenson",
           "pos": "RB",
-          "nflTeam": "CLE",
-          "points": 116.8,
+          "nflTeam": "NE",
+          "points": 157.2,
           "livePoints": 0
         },
         {
@@ -2767,11 +2767,11 @@
         },
         {
           "slot": "TE",
-          "id": "12506",
-          "name": "Harold Fannin Jr.",
+          "id": "9484",
+          "name": "Tucker Kraft",
           "pos": "TE",
-          "nflTeam": "CLE",
-          "points": 129.3,
+          "nflTeam": "GB",
+          "points": 96.7,
           "livePoints": 0
         },
         {
@@ -2804,19 +2804,19 @@
       ],
       "bench": [
         {
-          "id": "7611",
-          "name": "Rhamondre Stevenson",
-          "pos": "RB",
-          "nflTeam": "NE",
-          "points": 157.2,
+          "id": "12506",
+          "name": "Harold Fannin Jr.",
+          "pos": "TE",
+          "nflTeam": "CLE",
+          "points": 129.3,
           "livePoints": 0
         },
         {
-          "id": "9484",
-          "name": "Tucker Kraft",
-          "pos": "TE",
-          "nflTeam": "GB",
-          "points": 96.7,
+          "id": "12512",
+          "name": "Quinshon Judkins",
+          "pos": "RB",
+          "nflTeam": "CLE",
+          "points": 116.8,
           "livePoints": 0
         },
         {
@@ -3597,20 +3597,20 @@
         },
         {
           "slot": "RB",
-          "id": "6813",
-          "name": "Jonathan Taylor",
-          "pos": "RB",
-          "nflTeam": "IND",
-          "points": 205.5,
-          "livePoints": 0
-        },
-        {
-          "slot": "RB",
           "id": "4034",
           "name": "Christian McCaffrey",
           "pos": "RB",
           "nflTeam": "SF",
           "points": 246.3,
+          "livePoints": 0
+        },
+        {
+          "slot": "RB",
+          "id": "6813",
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "nflTeam": "IND",
+          "points": 205.5,
           "livePoints": 0
         },
         {
@@ -3642,11 +3642,11 @@
         },
         {
           "slot": "FLEX",
-          "id": "3198",
-          "name": "Derrick Henry",
-          "pos": "RB",
-          "nflTeam": "BAL",
-          "points": 189.98,
+          "id": "11834",
+          "name": "Devaughn Vele",
+          "pos": "WR",
+          "nflTeam": "NO",
+          "points": 99.3,
           "livePoints": 0
         },
         {
@@ -3670,19 +3670,19 @@
       ],
       "bench": [
         {
+          "id": "3198",
+          "name": "Derrick Henry",
+          "pos": "RB",
+          "nflTeam": "BAL",
+          "points": 189.98,
+          "livePoints": 0
+        },
+        {
           "id": "1166",
           "name": "Kirk Cousins",
           "pos": "QB",
           "nflTeam": "MIN",
           "points": 118.76,
-          "livePoints": 0
-        },
-        {
-          "id": "11834",
-          "name": "Devaughn Vele",
-          "pos": "WR",
-          "nflTeam": "NO",
-          "points": 99.3,
           "livePoints": 0
         },
         {
@@ -3754,11 +3754,11 @@
         },
         {
           "slot": "RB",
-          "id": "8155",
-          "name": "Breece Hall",
+          "id": "12533",
+          "name": "Jacory Croskey-Merritt",
           "pos": "RB",
-          "nflTeam": "NYJ",
-          "points": 90.3,
+          "nflTeam": "WAS",
+          "points": 76.3,
           "livePoints": 0
         },
         {
@@ -3790,11 +3790,11 @@
         },
         {
           "slot": "FLEX",
-          "id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "pos": "RB",
+          "id": "2449",
+          "name": "Stefon Diggs",
+          "pos": "WR",
           "nflTeam": "WAS",
-          "points": 76.3,
+          "points": 132.7,
           "livePoints": 0
         },
         {
@@ -3818,19 +3818,19 @@
       ],
       "bench": [
         {
-          "id": "2449",
-          "name": "Stefon Diggs",
-          "pos": "WR",
-          "nflTeam": "WAS",
-          "points": 132.7,
-          "livePoints": 0
-        },
-        {
           "id": "4035",
           "name": "Alvin Kamara",
           "pos": "RB",
           "nflTeam": "NO",
           "points": 99.6,
+          "livePoints": 0
+        },
+        {
+          "id": "8155",
+          "name": "Breece Hall",
+          "pos": "RB",
+          "nflTeam": "NYJ",
+          "points": 90.3,
           "livePoints": 0
         },
         {
