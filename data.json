@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:19:13.537Z",
+  "generatedAt": "2026-12-03T08:28:21.607Z",
   "season": "2026",
   "currentWeek": 13,
   "league": {
@@ -26,7 +26,7 @@
       "efficiency": 91.65,
       "benchPoints": 148.74,
       "playoffOdds": 100,
-      "topSeedOdds": 44.35,
+      "topSeedOdds": 43.72,
       "avgPoints": 136.13,
       "weekly": [
         {
@@ -118,7 +118,7 @@
       "efficiency": 87.32,
       "benchPoints": 234.48,
       "playoffOdds": 100,
-      "topSeedOdds": 46.95,
+      "topSeedOdds": 47.54,
       "avgPoints": 134.52,
       "weekly": [
         {
@@ -210,7 +210,7 @@
       "efficiency": 84.96,
       "benchPoints": 258.22,
       "playoffOdds": 100,
-      "topSeedOdds": 8.66,
+      "topSeedOdds": 8.69,
       "avgPoints": 121.53,
       "weekly": [
         {
@@ -302,7 +302,7 @@
       "efficiency": 93.03,
       "benchPoints": 103.8,
       "playoffOdds": 100,
-      "topSeedOdds": 0.04,
+      "topSeedOdds": 0.05,
       "avgPoints": 115.5,
       "weekly": [
         {
@@ -393,7 +393,7 @@
       "allPlayLosses": 65,
       "efficiency": 93.06,
       "benchPoints": 105.8,
-      "playoffOdds": 95.07,
+      "playoffOdds": 95.09,
       "topSeedOdds": 0,
       "avgPoints": 118.19,
       "weekly": [
@@ -485,7 +485,7 @@
       "allPlayLosses": 57,
       "efficiency": 93.53,
       "benchPoints": 98.8,
-      "playoffOdds": 69.91,
+      "playoffOdds": 69.33,
       "topSeedOdds": 0,
       "avgPoints": 119.03,
       "weekly": [
@@ -577,7 +577,7 @@
       "allPlayLosses": 57,
       "efficiency": 91.44,
       "benchPoints": 140.96,
-      "playoffOdds": 31.16,
+      "playoffOdds": 31.92,
       "topSeedOdds": 0,
       "avgPoints": 125.51,
       "weekly": [
@@ -669,7 +669,7 @@
       "allPlayLosses": 66,
       "efficiency": 90.86,
       "benchPoints": 137.12,
-      "playoffOdds": 3.86,
+      "playoffOdds": 3.66,
       "topSeedOdds": 0,
       "avgPoints": 113.64,
       "weekly": [
@@ -2444,11 +2444,11 @@
         },
         {
           "slot": "RB",
-          "id": "13337",
-          "name": "Emmett Johnson",
+          "id": "8151",
+          "name": "Kenneth Walker III",
           "pos": "RB",
           "nflTeam": "KC",
-          "points": 79,
+          "points": 196.4,
           "livePoints": 0
         },
         {
@@ -2507,23 +2507,15 @@
         },
         {
           "slot": "DEF",
-          "id": "WAS",
-          "name": "Commanders",
+          "id": "GB",
+          "name": "Packers",
           "pos": "DEF",
-          "nflTeam": "WAS",
-          "points": 49,
+          "nflTeam": "GB",
+          "points": 12,
           "livePoints": 0
         }
       ],
       "bench": [
-        {
-          "id": "8151",
-          "name": "Kenneth Walker III",
-          "pos": "RB",
-          "nflTeam": "KC",
-          "points": 196.4,
-          "livePoints": 0
-        },
         {
           "id": "11604",
           "name": "Brock Bowers",
@@ -2538,6 +2530,14 @@
           "pos": "WR",
           "nflTeam": "KC",
           "points": 102.6,
+          "livePoints": 0
+        },
+        {
+          "id": "13337",
+          "name": "Emmett Johnson",
+          "pos": "RB",
+          "nflTeam": "KC",
+          "points": 79,
           "livePoints": 0
         },
         {
@@ -2637,11 +2637,11 @@
         },
         {
           "slot": "FLEX",
-          "id": "9487",
-          "name": "Parker Washington",
+          "id": "7526",
+          "name": "Jaylen Waddle",
           "pos": "WR",
-          "nflTeam": "JAX",
-          "points": 156.1,
+          "nflTeam": "DEN",
+          "points": 101.4,
           "livePoints": 0
         },
         {
@@ -2655,21 +2655,21 @@
         },
         {
           "slot": "DEF",
-          "id": "NYJ",
-          "name": "Jets",
+          "id": "BUF",
+          "name": "Bills",
           "pos": "DEF",
-          "nflTeam": "NYJ",
-          "points": 16,
+          "nflTeam": "BUF",
+          "points": 15,
           "livePoints": 0
         }
       ],
       "bench": [
         {
-          "id": "7526",
-          "name": "Jaylen Waddle",
+          "id": "9487",
+          "name": "Parker Washington",
           "pos": "WR",
-          "nflTeam": "DEN",
-          "points": 101.4,
+          "nflTeam": "JAX",
+          "points": 156.1,
           "livePoints": 0
         },
         {
@@ -2689,11 +2689,11 @@
           "livePoints": 0
         },
         {
-          "id": "7567",
-          "name": "Kenny Gainwell",
-          "pos": "RB",
-          "nflTeam": "TB",
-          "points": 69.9,
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "pos": "TE",
+          "nflTeam": "ATL",
+          "points": 78,
           "livePoints": 0
         },
         {
@@ -2705,11 +2705,11 @@
           "livePoints": 0
         },
         {
-          "id": "4147",
-          "name": "Samaje Perine",
-          "pos": "RB",
-          "nflTeam": "CIN",
-          "points": 6.4,
+          "id": "8135",
+          "name": "Treylon Burks",
+          "pos": "WR",
+          "nflTeam": "WAS",
+          "points": 0,
           "livePoints": 0
         }
       ],
@@ -2722,11 +2722,11 @@
       "starters": [
         {
           "slot": "QB",
-          "id": "7523",
-          "name": "Trevor Lawrence",
+          "id": "4943",
+          "name": "Sam Darnold",
           "pos": "QB",
-          "nflTeam": "JAX",
-          "points": 210.12,
+          "nflTeam": "SEA",
+          "points": 101.32,
           "livePoints": 0
         },
         {
@@ -2785,11 +2785,11 @@
         },
         {
           "slot": "K",
-          "id": "13833",
-          "name": "Dominic Zvada",
+          "id": "13545",
+          "name": "Trey Smack",
           "pos": "K",
-          "nflTeam": "NYG",
-          "points": 11,
+          "nflTeam": "GB",
+          "points": 22,
           "livePoints": 0
         },
         {
@@ -2803,6 +2803,14 @@
         }
       ],
       "bench": [
+        {
+          "id": "7523",
+          "name": "Trevor Lawrence",
+          "pos": "QB",
+          "nflTeam": "JAX",
+          "points": 210.12,
+          "livePoints": 0
+        },
         {
           "id": "12506",
           "name": "Harold Fannin Jr.",
@@ -2820,11 +2828,11 @@
           "livePoints": 0
         },
         {
-          "id": "9480",
-          "name": "Brenton Strange",
-          "pos": "TE",
-          "nflTeam": "JAX",
-          "points": 54.6,
+          "id": "SEA",
+          "name": "Seahawks",
+          "pos": "DEF",
+          "nflTeam": "SEA",
+          "points": 74,
           "livePoints": 0
         },
         {
@@ -2833,14 +2841,6 @@
           "pos": "TE",
           "nflTeam": "HOU",
           "points": 48.6,
-          "livePoints": 0
-        },
-        {
-          "id": "CLE",
-          "name": "Browns",
-          "pos": "DEF",
-          "nflTeam": "CLE",
-          "points": 22,
           "livePoints": 0
         },
         {
@@ -3211,28 +3211,30 @@
         },
         {
           "slot": "FLEX",
-          "id": "4177",
-          "name": "Mack Hollins",
+          "id": "13296",
+          "name": "Caleb Douglas",
           "pos": "WR",
-          "nflTeam": "NE",
-          "points": 12.2,
+          "nflTeam": "MIA",
+          "points": 12.9,
           "livePoints": 0
         },
         {
           "slot": "K",
-          "id": null,
-          "name": "Empty",
-          "pos": null,
-          "nflTeam": null,
-          "points": 0
+          "id": "7042",
+          "name": "Tyler Bass",
+          "pos": "K",
+          "nflTeam": "BUF",
+          "points": 30,
+          "livePoints": 0
         },
         {
           "slot": "DEF",
-          "id": null,
-          "name": "Empty",
-          "pos": null,
-          "nflTeam": null,
-          "points": 0
+          "id": "TB",
+          "name": "Buccaneers",
+          "pos": "DEF",
+          "nflTeam": "TB",
+          "points": 32,
+          "livePoints": 0
         }
       ],
       "bench": [
@@ -3261,35 +3263,19 @@
           "livePoints": 0
         },
         {
-          "id": "TB",
-          "name": "Buccaneers",
-          "pos": "DEF",
-          "nflTeam": "TB",
-          "points": 32,
-          "livePoints": 0
-        },
-        {
-          "id": "4017",
-          "name": "Deshaun Watson",
+          "id": "12522",
+          "name": "Cam Ward",
           "pos": "QB",
-          "nflTeam": "CLE",
-          "points": 17.4,
+          "nflTeam": "TEN",
+          "points": 22.22,
           "livePoints": 0
         },
         {
-          "id": "6650",
-          "name": "Chase McLaughlin",
-          "pos": "K",
-          "nflTeam": "TB",
-          "points": 15,
-          "livePoints": 0
-        },
-        {
-          "id": "13296",
-          "name": "Caleb Douglas",
+          "id": "12509",
+          "name": "Tre' Harris",
           "pos": "WR",
-          "nflTeam": "MIA",
-          "points": 12.9,
+          "nflTeam": "LAC",
+          "points": 9,
           "livePoints": 0
         },
         {
@@ -3449,11 +3435,11 @@
       "starters": [
         {
           "slot": "QB",
-          "id": "13269",
-          "name": "Fernando Mendoza",
+          "id": "12524",
+          "name": "Shedeur Sanders",
           "pos": "QB",
-          "nflTeam": "LV",
-          "points": 11.96,
+          "nflTeam": "CLE",
+          "points": 0,
           "livePoints": 0
         },
         {
@@ -3521,11 +3507,11 @@
         },
         {
           "slot": "DEF",
-          "id": "NYG",
-          "name": "Giants",
+          "id": "DET",
+          "name": "Lions",
           "pos": "DEF",
-          "nflTeam": "NYG",
-          "points": 7,
+          "nflTeam": "DET",
+          "points": 16,
           "livePoints": 0
         }
       ],
@@ -3536,14 +3522,6 @@
           "pos": "QB",
           "nflTeam": "CAR",
           "points": 165.36,
-          "livePoints": 0
-        },
-        {
-          "id": "11610",
-          "name": "Malik Washington",
-          "pos": "WR",
-          "nflTeam": "MIA",
-          "points": 70.16,
           "livePoints": 0
         },
         {
@@ -3571,10 +3549,10 @@
           "livePoints": 0
         },
         {
-          "id": "4895",
-          "name": "Lamar Atkins",
+          "id": "13285",
+          "name": "Malachi Fields",
           "pos": "WR",
-          "nflTeam": null,
+          "nflTeam": "NYG",
           "points": 0,
           "livePoints": 0
         }
@@ -3606,11 +3584,11 @@
         },
         {
           "slot": "RB",
-          "id": "6813",
-          "name": "Jonathan Taylor",
+          "id": "11577",
+          "name": "Will Shipley",
           "pos": "RB",
-          "nflTeam": "IND",
-          "points": 205.5,
+          "nflTeam": "PHI",
+          "points": 8.3,
           "livePoints": 0
         },
         {
@@ -3651,11 +3629,11 @@
         },
         {
           "slot": "K",
-          "id": "6083",
-          "name": "Matt Gay",
+          "id": "1264",
+          "name": "Justin Tucker",
           "pos": "K",
-          "nflTeam": "LV",
-          "points": 69,
+          "nflTeam": "KC",
+          "points": 0,
           "livePoints": 0
         },
         {
@@ -3669,6 +3647,14 @@
         }
       ],
       "bench": [
+        {
+          "id": "6813",
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "nflTeam": "IND",
+          "points": 205.5,
+          "livePoints": 0
+        },
         {
           "id": "3198",
           "name": "Derrick Henry",
@@ -3686,11 +3672,11 @@
           "livePoints": 0
         },
         {
-          "id": "1479",
-          "name": "Keenan Allen",
-          "pos": "WR",
-          "nflTeam": "SF",
-          "points": 49.1,
+          "id": "6083",
+          "name": "Matt Gay",
+          "pos": "K",
+          "nflTeam": "LV",
+          "points": 69,
           "livePoints": 0
         },
         {
@@ -3702,19 +3688,11 @@
           "livePoints": 0
         },
         {
-          "id": "CHI",
-          "name": "Bears",
-          "pos": "DEF",
-          "nflTeam": "CHI",
-          "points": 41,
-          "livePoints": 0
-        },
-        {
-          "id": "2505",
-          "name": "Darren Waller",
-          "pos": "TE",
-          "nflTeam": "CAR",
-          "points": 19.1,
+          "id": "13294",
+          "name": "Makai Lemon",
+          "pos": "WR",
+          "nflTeam": "PHI",
+          "points": 21.8,
           "livePoints": 0
         }
       ],
@@ -3902,11 +3880,11 @@
         },
         {
           "slot": "WR",
-          "id": "13301",
-          "name": "Antonio Williams",
+          "id": "11646",
+          "name": "Jalen Coker",
           "pos": "WR",
-          "nflTeam": "WAS",
-          "points": 40.6,
+          "nflTeam": "CAR",
+          "points": 123.2,
           "livePoints": 0
         },
         {
@@ -3957,14 +3935,6 @@
       ],
       "bench": [
         {
-          "id": "11646",
-          "name": "Jalen Coker",
-          "pos": "WR",
-          "nflTeam": "CAR",
-          "points": 123.2,
-          "livePoints": 0
-        },
-        {
           "id": "13346",
           "name": "Denzel Boston",
           "pos": "WR",
@@ -3994,6 +3964,14 @@
           "pos": "RB",
           "nflTeam": "BAL",
           "points": 40.9,
+          "livePoints": 0
+        },
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "nflTeam": "WAS",
+          "points": 40.6,
           "livePoints": 0
         },
         {
