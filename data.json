@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:28:21.607Z",
+  "generatedAt": "2026-12-04T06:54:52.423Z",
   "season": "2026",
   "currentWeek": 13,
   "league": {
@@ -26,7 +26,7 @@
       "efficiency": 91.65,
       "benchPoints": 148.74,
       "playoffOdds": 100,
-      "topSeedOdds": 43.72,
+      "topSeedOdds": 44.36,
       "avgPoints": 136.13,
       "weekly": [
         {
@@ -118,7 +118,7 @@
       "efficiency": 87.32,
       "benchPoints": 234.48,
       "playoffOdds": 100,
-      "topSeedOdds": 47.54,
+      "topSeedOdds": 46.79,
       "avgPoints": 134.52,
       "weekly": [
         {
@@ -210,7 +210,7 @@
       "efficiency": 84.96,
       "benchPoints": 258.22,
       "playoffOdds": 100,
-      "topSeedOdds": 8.69,
+      "topSeedOdds": 8.78,
       "avgPoints": 121.53,
       "weekly": [
         {
@@ -302,7 +302,7 @@
       "efficiency": 93.03,
       "benchPoints": 103.8,
       "playoffOdds": 100,
-      "topSeedOdds": 0.05,
+      "topSeedOdds": 0.07,
       "avgPoints": 115.5,
       "weekly": [
         {
@@ -393,7 +393,7 @@
       "allPlayLosses": 65,
       "efficiency": 93.06,
       "benchPoints": 105.8,
-      "playoffOdds": 95.09,
+      "playoffOdds": 95.23,
       "topSeedOdds": 0,
       "avgPoints": 118.19,
       "weekly": [
@@ -485,7 +485,7 @@
       "allPlayLosses": 57,
       "efficiency": 93.53,
       "benchPoints": 98.8,
-      "playoffOdds": 69.33,
+      "playoffOdds": 69.8,
       "topSeedOdds": 0,
       "avgPoints": 119.03,
       "weekly": [
@@ -577,7 +577,7 @@
       "allPlayLosses": 57,
       "efficiency": 91.44,
       "benchPoints": 140.96,
-      "playoffOdds": 31.92,
+      "playoffOdds": 31.21,
       "topSeedOdds": 0,
       "avgPoints": 125.51,
       "weekly": [
@@ -669,7 +669,7 @@
       "allPlayLosses": 66,
       "efficiency": 90.86,
       "benchPoints": 137.12,
-      "playoffOdds": 3.66,
+      "playoffOdds": 3.76,
       "topSeedOdds": 0,
       "avgPoints": 113.64,
       "weekly": [
@@ -2387,6 +2387,22 @@
       "points": 50
     },
     {
+      "player": "Rams",
+      "pos": "DEF",
+      "team": "mcooney32",
+      "rosterId": 2,
+      "week": 8,
+      "points": 50
+    },
+    {
+      "player": "Emmett Johnson",
+      "pos": "RB",
+      "team": "Crashee and Co.",
+      "rosterId": 1,
+      "week": 10,
+      "points": 49.9
+    },
+    {
       "player": "Devaughn Vele",
       "pos": "WR",
       "team": "hniehaus",
@@ -2409,22 +2425,6 @@
       "rosterId": 5,
       "week": 1,
       "points": 47.4
-    },
-    {
-      "player": "Rams",
-      "pos": "DEF",
-      "team": "mcooney32",
-      "rosterId": 2,
-      "week": 8,
-      "points": 45
-    },
-    {
-      "player": "C.J. Stroud",
-      "pos": "QB",
-      "team": "Crashee and Co.",
-      "rosterId": 1,
-      "week": 4,
-      "points": 44.92
     }
   ],
   "rosters": [
@@ -2449,7 +2449,7 @@
           "pos": "RB",
           "nflTeam": "KC",
           "points": 196.4,
-          "livePoints": 0
+          "livePoints": 19
         },
         {
           "slot": "RB",
@@ -2489,11 +2489,11 @@
         },
         {
           "slot": "FLEX",
-          "id": "10229",
-          "name": "Rashee Rice",
-          "pos": "WR",
-          "nflTeam": "KC",
-          "points": 94.6,
+          "id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "pos": "RB",
+          "nflTeam": "JAX",
+          "points": 22.3,
           "livePoints": 0
         },
         {
@@ -2530,7 +2530,15 @@
           "pos": "WR",
           "nflTeam": "KC",
           "points": 102.6,
-          "livePoints": 0
+          "livePoints": 16.6
+        },
+        {
+          "id": "10229",
+          "name": "Rashee Rice",
+          "pos": "WR",
+          "nflTeam": "KC",
+          "points": 94.6,
+          "livePoints": 9.2
         },
         {
           "id": "13337",
@@ -2538,7 +2546,7 @@
           "pos": "RB",
           "nflTeam": "KC",
           "points": 79,
-          "livePoints": 0
+          "livePoints": 6
         },
         {
           "id": "5947",
@@ -2546,14 +2554,6 @@
           "pos": "WR",
           "nflTeam": "JAX",
           "points": 71.9,
-          "livePoints": 0
-        },
-        {
-          "id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "pos": "RB",
-          "nflTeam": "JAX",
-          "points": 22.3,
           "livePoints": 0
         },
         {
@@ -2606,7 +2606,7 @@
           "pos": "RB",
           "nflTeam": "LAR",
           "points": 180.8,
-          "livePoints": 0
+          "livePoints": 2.5
         },
         {
           "slot": "WR",
@@ -2678,7 +2678,7 @@
           "pos": "DEF",
           "nflTeam": "LAR",
           "points": 87,
-          "livePoints": 0
+          "livePoints": 5
         },
         {
           "id": "5022",
@@ -2973,7 +2973,7 @@
           "pos": "WR",
           "nflTeam": "KC",
           "points": 78.6,
-          "livePoints": 0
+          "livePoints": 8.5
         },
         {
           "id": "96",
@@ -3015,7 +3015,7 @@
           "pos": "QB",
           "nflTeam": "KC",
           "points": 213.52,
-          "livePoints": 0
+          "livePoints": 15.2
         },
         {
           "slot": "RB",
@@ -3136,7 +3136,7 @@
           "pos": "TE",
           "nflTeam": "LAR",
           "points": 25.4,
-          "livePoints": 0
+          "livePoints": 5.3
         }
       ],
       "ir": [
@@ -3271,19 +3271,19 @@
           "livePoints": 0
         },
         {
-          "id": "12509",
-          "name": "Tre' Harris",
-          "pos": "WR",
-          "nflTeam": "LAC",
-          "points": 9,
-          "livePoints": 0
-        },
-        {
           "id": "13317",
           "name": "Ted Hurst III",
           "pos": "WR",
           "nflTeam": "TB",
           "points": 7.6,
+          "livePoints": 0
+        },
+        {
+          "id": "9506",
+          "name": "Sean Tucker",
+          "pos": "RB",
+          "nflTeam": "TB",
+          "points": 0,
           "livePoints": 0
         }
       ],
@@ -3355,7 +3355,7 @@
           "pos": "TE",
           "nflTeam": "KC",
           "points": 140.8,
-          "livePoints": 0
+          "livePoints": 6.4
         },
         {
           "slot": "K",
@@ -3373,7 +3373,7 @@
           "pos": "DEF",
           "nflTeam": "KC",
           "points": 56,
-          "livePoints": 0
+          "livePoints": 7
         }
       ],
       "bench": [
@@ -3383,7 +3383,7 @@
           "pos": "QB",
           "nflTeam": "LAR",
           "points": 177.22,
-          "livePoints": 0
+          "livePoints": 10.24
         },
         {
           "id": "8228",
@@ -3634,7 +3634,7 @@
           "pos": "K",
           "nflTeam": "KC",
           "points": 0,
-          "livePoints": 0
+          "livePoints": 9
         },
         {
           "slot": "DEF",
@@ -4001,11 +4001,11 @@
       "starters": [
         {
           "slot": "QB",
-          "id": "1373",
-          "name": "Geno Smith",
+          "id": "8183",
+          "name": "Brock Purdy",
           "pos": "QB",
-          "nflTeam": "NYJ",
-          "points": 13.52,
+          "nflTeam": "SF",
+          "points": 230.16,
           "livePoints": 0
         },
         {
@@ -4015,7 +4015,7 @@
           "pos": "RB",
           "nflTeam": "LAR",
           "points": 144,
-          "livePoints": 0
+          "livePoints": 13
         },
         {
           "slot": "RB",
@@ -4037,38 +4037,38 @@
         },
         {
           "slot": "WR",
-          "id": "8134",
-          "name": "Khalil Shakir",
+          "id": "12540",
+          "name": "Chimere Dike",
           "pos": "WR",
-          "nflTeam": "BUF",
-          "points": 105.3,
+          "nflTeam": "TEN",
+          "points": 8.9,
           "livePoints": 0
         },
         {
           "slot": "TE",
-          "id": "12517",
-          "name": "Colston Loveland",
+          "id": "11603",
+          "name": "AJ Barner",
           "pos": "TE",
-          "nflTeam": "CHI",
-          "points": 94.7,
+          "nflTeam": "SEA",
+          "points": 0,
           "livePoints": 0
         },
         {
           "slot": "FLEX",
-          "id": "4199",
-          "name": "Aaron Jones Sr.",
+          "id": "12507",
+          "name": "Omarion Hampton",
           "pos": "RB",
-          "nflTeam": "MIN",
-          "points": 120.7,
+          "nflTeam": "LAC",
+          "points": 115.9,
           "livePoints": 0
         },
         {
           "slot": "K",
-          "id": "5119",
-          "name": "Jason Sanders",
+          "id": "2020",
+          "name": "Cairo Santos",
           "pos": "K",
-          "nflTeam": "NYJ",
-          "points": 36,
+          "nflTeam": "CHI",
+          "points": 24,
           "livePoints": 0
         },
         {
@@ -4083,14 +4083,6 @@
       ],
       "bench": [
         {
-          "id": "8183",
-          "name": "Brock Purdy",
-          "pos": "QB",
-          "nflTeam": "SF",
-          "points": 230.16,
-          "livePoints": 0
-        },
-        {
           "id": "6797",
           "name": "Justin Herbert",
           "pos": "QB",
@@ -4099,19 +4091,27 @@
           "livePoints": 0
         },
         {
-          "id": "12507",
-          "name": "Omarion Hampton",
+          "id": "4199",
+          "name": "Aaron Jones Sr.",
           "pos": "RB",
-          "nflTeam": "LAC",
-          "points": 115.9,
+          "nflTeam": "MIN",
+          "points": 120.7,
           "livePoints": 0
         },
         {
-          "id": "2020",
-          "name": "Cairo Santos",
+          "id": "8134",
+          "name": "Khalil Shakir",
+          "pos": "WR",
+          "nflTeam": "BUF",
+          "points": 105.3,
+          "livePoints": 0
+        },
+        {
+          "id": "5119",
+          "name": "Jason Sanders",
           "pos": "K",
-          "nflTeam": "CHI",
-          "points": 24,
+          "nflTeam": "NYJ",
+          "points": 36,
           "livePoints": 0
         },
         {
@@ -4121,17 +4121,18 @@
           "nflTeam": "HOU",
           "points": 21.2,
           "livePoints": 0
-        },
-        {
-          "id": "12540",
-          "name": "Chimere Dike",
-          "pos": "WR",
-          "nflTeam": "TEN",
-          "points": 8.9,
-          "livePoints": 0
         }
       ],
-      "ir": []
+      "ir": [
+        {
+          "id": "12517",
+          "name": "Colston Loveland",
+          "pos": "TE",
+          "nflTeam": "CHI",
+          "points": 94.7,
+          "livePoints": 0
+        }
+      ]
     }
   ],
   "recaps": {
